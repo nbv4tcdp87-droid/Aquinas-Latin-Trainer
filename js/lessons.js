@@ -4,7 +4,7 @@
 //
 // Lesson text uses a small markup (see md below): *Latin* in italics, **bold**, [highlighted] words in
 // examples, and {{lesson-id}} for a link to another lesson.
-import { LESSONS } from '../data/lessons/index.js';
+import { LESSONS, PARTS } from '../data/lessons/index.js';
 import { linkParam, updateLink } from './book.js';
 import { normalizeLatin, insertAtCursor, shuffle } from './util.js';
 
@@ -88,20 +88,26 @@ function showList() {
   lessonCard.style.display = 'none';
   listCard.style.display = '';
   const progress = loadProgress();
-  listEl.innerHTML = LESSONS.map((lesson, i) => {
+  const item = lesson => {
     const p = progress[lesson.id];
     const status = !p ? ''
       : p.best === p.total ? `<span class="lesson-status done">✓ ${p.best}/${p.total}</span>`
       : `<span class="lesson-status">Best ${p.best}/${p.total}</span>`;
     return `<button class="lesson-item" data-id="${lesson.id}">
-      <span class="lesson-num">${i + 1}</span>
+      <span class="lesson-num">${byId.get(lesson.id).number}</span>
       <span class="lesson-text">
         <span class="lesson-title">${md(lesson.title)}</span>
         <span class="lesson-summary">${md(lesson.summary)}</span>
       </span>
       ${status}
     </button>`;
-  }).join('');
+  };
+  listEl.innerHTML = PARTS.map(part => `
+    <section class="lesson-part">
+      <h3>${md(part.title)}</h3>
+      <p>${md(part.text)}</p>
+      <div class="lesson-list">${part.lessons.map(item).join('')}</div>
+    </section>`).join('');
   listEl.querySelectorAll('.lesson-item').forEach(btn => { btn.onclick = () => showLesson(btn.dataset.id); });
 }
 

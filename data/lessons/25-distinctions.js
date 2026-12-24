@@ -1,0 +1,191 @@
+// Lesson 25 (last of Part Two): distinctions. Counting the senses of a word (dupliciter, ūnō modō … aliō modō),
+// aliud est … aliud, qualifying a claim (quōdammodo, propriē), and how a distinction answers an objection.
+export default {
+  id: 'distinctions',
+  title: 'Distinctions: *dupliciter, ūnō modō … aliō modō*',
+  summary: 'How Thomas sorts out the senses of a word (*dupliciter*, *ūnō modō … aliō modō*), limits a claim (*aliquō modō*, *quantum ad*), and uses a distinction to answer an objection.',
+  intro: 'When two good arguments seem to clash, Thomas usually suspects that a word is being used in two senses. Much of the *Summa* consists of finding those senses and saying which one is true. The Latin for this follows a few fixed patterns.',
+  sections: [
+    {
+      h: 'In two ways',
+      blocks: [
+        'A distinction is announced with a number word, and then the senses follow one at a time:',
+        {
+          table: [
+            ['Latin', 'Meaning'],
+            ['*dupliciter*, *tripliciter*, *multipliciter*', 'in two ways, in three ways, in many ways'],
+            ['*duplex*, *triplex*, *multiplex*', 'twofold, threefold, manifold'],
+            ['*ūnō modō … aliō modō*', 'in one way … in another way'],
+            ['*ūna … alia*', 'one (kind) … another'],
+            ['*prīmō quidem … secundō vērō*', 'first … and second'],
+          ],
+          latin: [],
+          rowHeads: false,
+        },
+        { ex: 'Respondeo dicendum quod aliquid est in genere [dupliciter]. [Uno modo] simpliciter et proprie; sicut species, quae sub genere continentur. [Alio modo], per reductionem, sicut principia et privationes…', ref: 'I q. 3 a. 5 co.', en: 'I answer that it must be said that something is in a genus in two ways. In one way, simply and properly, like the species that are contained under a genus. In another way, by reduction, like principles and privations…', note: 'The last two sentences have no main verb. They borrow *est in genere* from the first ({{ellipsis}}).' },
+        '*Duplex* and *triplex* are adjectives. English often prefers a plural: *duplex opīniō* is "two opinions".',
+        'If the thing being divided is a word, look for *dīcitur*, "is said", that is, "is used":',
+        { ex: 'Ad secundum dicendum quod esse [dupliciter dicitur], [uno modo], significat actum essendi; [alio modo], significat compositionem propositionis…', ref: 'I q. 3 a. 4 ad 2', en: 'To the second it must be said that "to be" is used in two ways: in one way it signifies the act of existing; in another way it signifies the composition of a proposition…' },
+      ],
+    },
+    {
+      h: 'One thing and another',
+      blocks: [
+        '*Aliud est … aliud*, "it is one thing to … and another to …", sets two ideas apart that might be confused. The second *aliud* may be left out, as here:',
+        { ex: 'Respondeo dicendum quod [aliud est] esse infinitum secundum suam essentiam, et secundum magnitudinem.', ref: 'I q. 7 a. 3 co.', en: 'I answer that it must be said that it is one thing to be infinite in essence and another to be infinite in magnitude.' },
+        'The same thing can be true and not true of something, in different respects. *Quantum ad*, "as regards", names the respect:',
+        { ex: '…omne quod movetur, [quantum ad aliquid] manet, et [quantum ad aliquid] transit…', ref: 'I q. 9 a. 1 co.', en: '…everything that is changed remains in one respect and passes away in another…' },
+        'You already know the great pairs of this kind: *per sē* and *per accidēns*, *simpliciter* and *secundum quid*, *in āctū* and *in potentiā* ({{idioms}}). When one half of a pair turns up, expect the other.',
+      ],
+    },
+    {
+      h: 'Saying it with care',
+      blocks: [
+        'Some words let Thomas say a thing without saying too much:',
+        {
+          table: [
+            ['Latin', 'Meaning'],
+            ['*quōdammodo*, *aliquō modō*', 'in a way'],
+            ['*quasi*', 'as it were'],
+            ['*propriē*', 'properly, in the strict sense'],
+            ['*magis*', 'rather'],
+            ['*nōn tamen*', 'but not'],
+          ],
+          latin: [],
+          rowHeads: false,
+        },
+        { ex: 'Et similiter dici potest [aliquo modo] quod creatura sit similis Deo, [non tamen] quod Deus sit similis creaturae.', ref: 'I q. 4 a. 3 ad 4', en: 'And similarly it can in a way be said that a creature is like God, but not that God is like a creature.' },
+        'Don\'t skip these words when you translate. "It can be said" and "it can in a way be said" are different answers.',
+      ],
+    },
+    {
+      h: 'How a distinction answers an objection',
+      blocks: [
+        'Here is the objection from {{arguments}} again, about whether God is in all things:',
+        { ex: 'Quod enim est [supra] omnia, non est [in] omnibus rebus. Sed Deus est supra omnia… Ergo Deus non est in omnibus rebus.', ref: 'I q. 8 a. 1 arg. 1', en: 'For what is above all things is not in all things. But God is above all things… Therefore God is not in all things.' },
+        'And here is the reply:',
+        { ex: 'Ad primum ergo dicendum quod Deus est supra omnia [per excellentiam] suae naturae, et tamen est in omnibus rebus, [ut causans] omnium esse…', ref: 'I q. 8 a. 1 ad 1', en: 'To the first, then, it must be said that God is above all things by the excellence of his nature, and yet he is in all things as causing the existence of them all…' },
+        'The objection treats "above" and "in" as two places, so that nothing could be both. The reply gives each word its own sense, one with *per* and one with *ut*. Taken in those senses, both can be true. Most replies work this way, so read them with three questions:',
+        {
+          ul: [
+            'Which word does the objection lean on?',
+            'What sense, or senses, does the reply give it? Look for *per*, *secundum*, *quantum ad*, *inquantum*, *ut*.',
+            'In which sense is the objection\'s premise true, and is that the sense its conclusion needs?',
+          ],
+        },
+      ],
+    },
+    {
+      h: 'Reading a whole article',
+      blocks: [
+        'You now have what you need to read an article from beginning to end. One good order is this:',
+        {
+          ul: [
+            'Read the title question and the first sentence of the body (*Respondeō dīcendum quod* …). Now you know where Thomas is going.',
+            'Read the objections. Find the two premises and the conclusion of each.',
+            'Read the body slowly. Mark the distinctions, and number the proofs.',
+            'Read each reply right after its own objection, and ask which word was distinguished.',
+          ],
+        },
+        'The Translation section of this site has sentences from Questions 1–10 to practice on, and the vocabulary sets are divided by article, so you can learn an article\'s words before you read it.',
+      ],
+    },
+  ],
+  practice: [
+    {
+      type: 'match',
+      q: 'Match each expression with its meaning.',
+      pairs: [
+        ['*dupliciter*', 'in two ways'],
+        ['*triplex*', 'threefold'],
+        ['*aliō modō*', 'in another way'],
+        ['*quōdammodo*', 'in a way, so to speak'],
+        ['*propriē*', 'in the strict sense'],
+        ['*quantum ad*', 'as regards'],
+      ],
+      why: '*Dupliciter* is an adverb and goes with a verb; *triplex* is an adjective and goes with a noun.',
+    },
+    {
+      type: 'choice',
+      q: 'What does *duplex opīniō* mean here?',
+      la: 'Respondeo dicendum quod circa hoc fuit [duplex opinio].',
+      ref: 'I q. 7 a. 4 co.',
+      options: [
+        'there were two opinions',
+        'the same opinion was given twice',
+        'there was a deceitful opinion',
+        'there was a second opinion',
+      ],
+      answer: 0,
+      why: '*Duplex* is singular in Latin, but English wants a plural: "I answer that it must be said that there were two opinions about this."',
+    },
+    {
+      type: 'pick',
+      q: 'Click the two words that introduce the two kinds of demonstration.',
+      la: 'Respondeo dicendum quod duplex est demonstratio. {Una} quae est per causam… {Alia} est per effectum…',
+      ref: 'I q. 2 a. 2 co.',
+      why: '*Ūna … alia*, feminine for *dēmōnstrātiō*: "there are two kinds of demonstration. One is through the cause… The other is through the effect…"',
+    },
+    {
+      type: 'choice',
+      q: 'What does Thomas say is impossible?',
+      la: 'Impossibile est ergo quod in Deo sit [aliud esse, et aliud eius essentia].',
+      ref: 'I q. 3 a. 4 co.',
+      options: [
+        'that existence be one thing in God and his essence another',
+        'that there be another God with another essence',
+        'that something else exist in God\'s essence',
+        'that God\'s existence and essence be the same',
+      ],
+      answer: 0,
+      why: '*Aliud … aliud*, "one thing … another": "Therefore it is impossible that in God existence should be one thing and his essence another." So the two are the same.',
+    },
+    {
+      type: 'typed',
+      q: 'Type the adverb that means "in three ways".',
+      answers: ['tripliciter'],
+      why: '*Duplex* gives *dupliciter*, *triplex* gives *tripliciter*, and *multiplex* gives *multipliciter*, with the ending *-iter* ({{word-building}}).',
+    },
+    {
+      type: 'choice',
+      q: 'What does the repeated phrase mean here?',
+      la: '…cum ista scientia [quantum ad aliquid] sit speculativa, et [quantum ad aliquid] sit practica…',
+      ref: 'I q. 1 a. 5 co.',
+      options: [
+        'in one respect … in another respect',
+        'as much as possible … as much as possible',
+        'for someone … for someone else',
+        'at one time … at another time',
+      ],
+      answer: 0,
+      why: '"Since this science is in one respect speculative and in another respect practical". The same words are repeated, but they point to two different respects.',
+    },
+    {
+      type: 'choice',
+      q: 'An objection said that eternity can\'t be called "whole" (*tōta*), because it has no parts. How does the reply meet it?',
+      la: 'Ad tertium dicendum quod aeternitas dicitur tota, non quia habet partes, sed inquantum nihil ei deest.',
+      ref: 'I q. 10 a. 1 ad 3',
+      options: [
+        'It gives "whole" another sense: lacking nothing.',
+        'It denies that eternity is whole.',
+        'It says that eternity does have parts.',
+        'It says that only time can be whole.',
+      ],
+      answer: 0,
+      why: 'The objection leans on *tōtum* as "having parts". The reply agrees that eternity has none, and says it is whole in another sense, "insofar as nothing is lacking to it".',
+    },
+    {
+      type: 'typed',
+      q: 'Fill the gap: *ūnō modō … ____ modō*, "in one way … in another way".',
+      answers: ['aliō'],
+      why: 'Both are ablatives of manner ({{ablative}}).',
+    },
+    {
+      type: 'translate',
+      la: 'Respondeo dicendum quod Deus dicitur esse in re aliqua dupliciter. Uno modo, per modum causae agentis, et sic est in omnibus rebus creatis ab ipso.',
+      ref: 'I q. 8 a. 3 co.',
+      model: 'I answer that it must be said that God is said to be in a thing in two ways. In one way, in the manner of an acting cause, and in this way he is in all the things created by him.',
+      why: '*Dīcitur esse* is personal, "is said to be" ({{infinitives}}); *per modum* + genitive, "in the manner of" ({{prepositions}}).',
+    },
+  ],
+};

@@ -62,6 +62,7 @@ export default {
       h: 'Putting it together',
       blocks: [
         'You now have the grammar of Questions 1–10. When you meet a hard sentence, find the main verb first; then find the small words that join its clauses (*quod*, *cum*, *ut*, *sī*, *quia*) and settle the mood of each clause; then the pronouns and participles. The Translation section of this site lets you tag every word of a sentence and check your analysis.',
+        'Part Two puts this grammar to work. It begins with taking a long sentence apart ({{skeleton}}) and ends with following Thomas\'s arguments ({{arguments}}) and his distinctions ({{distinctions}}).',
       ],
     },
   ],

@@ -10,14 +10,17 @@ HTML/CSS/JS, so it runs from any static host. Progress is kept only in each stud
 
 ## Sections
 
-- **Lessons** (`lessons.html`) — fifteen short lessons on the grammar the Summa needs beyond what a
-  student brings from the noun declensions, adjective agreement, the indicative, and Latin for the
-  New Millennium, Chapters 1–10: how an article is built; the personal, demonstrative, relative,
+- **Lessons** (`lessons.html`) — twenty-five short lessons in two parts. Part One (Lessons 1–15) is
+  the grammar the Summa needs beyond what a student brings from the noun declensions, adjective
+  agreement, the indicative, and Latin for the New Millennium, Chapters 1–10: how an article is built; the personal, demonstrative, relative,
   interrogative, and indefinite pronouns; comparison; deponent and irregular verbs; participles and
   the ablative absolute; gerunds and gerundives (*dīcendum est*); infinitives, *esse* as a noun,
   and indirect statement; *quod* and *quia* clauses; the subjunctive (forms, indirect questions,
   *vidētur quod*, then *cum*, *ut*, *sī*, *licet*, *oportet quod*); impersonal verbs; and the
-  connectives and set phrases of scholastic Latin. Each lesson explains with examples quoted from
+  connectives and set phrases of scholastic Latin. Part Two (Lessons 16–25) is about reading
+  Thomas's sentences and arguments: taking a long sentence apart; words left out; the genitive,
+  dative, and ablative at work; prepositions in scholastic use; paired words and negatives; how
+  words are built; how a proof is put together; and distinctions. Each lesson explains with examples quoted from
   Qq. 1–10 (with references and original translations) and ends with practice: multiple choice,
   matching, typed forms, clicking words in a Summa sentence, and a translation to compare with a
   model. Eight answers per lesson are scored on the first try; the best score shows on the lesson
@@ -102,9 +105,9 @@ As on the LFNM site, each page keeps its address bar in step with what is chosen
   case, number, person, tense, and mood, and each adjective or participle must agree with the noun
   it is tagged to. Analyses, notes, and translations are original.
 - `tools/candidates.mjs` lists a question's shorter sentences, for choosing new ones.
-- **Lessons**: `data/lessons/01-article.js` … `15-idioms.js`, one file per lesson (sections of
-  paragraphs, tables, and examples, then the practice), listed in order in `data/lessons/index.js`
-  and drawn by `js/lessons.js`. In the text, `*…*` marks Latin, `[…]` highlights a word in an
+- **Lessons**: `data/lessons/01-article.js` … `25-distinctions.js`, one file per lesson (sections of
+  paragraphs, tables, and examples, then the practice), listed in order and grouped into parts in
+  `data/lessons/index.js` and drawn by `js/lessons.js`. In the text, `*…*` marks Latin, `[…]` highlights a word in an
   example, `{…}` marks the words to click in a click-the-words exercise, and `{{lesson-id}}` links
   to another lesson. `tools/check-lessons.mjs` checks every lesson: each example and exercise that
   cites the Summa must quote its paragraph word for word, each paradigm table marked `forms: true`

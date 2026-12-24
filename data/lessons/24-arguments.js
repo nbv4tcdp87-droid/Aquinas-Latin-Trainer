@@ -1,0 +1,166 @@
+// Lesson 24: how Thomas's proofs are put together. Premises and conclusion, the middle term, a claim stated
+// first and proved after, refutation by consequence, and the phrases that mark each step.
+export default {
+  id: 'arguments',
+  title: 'Following an Argument',
+  summary: 'How a proof is built from two premises and a conclusion, the words that mark each step, and how Thomas refutes a claim by showing what would follow from it (*quod est impossibile*).',
+  intro: 'By now you can read the sentences. This lesson is about how they fit together. Nearly every paragraph of the *Summa* is a chain of short proofs, most of them built on one simple plan. Once you know the plan, you can often tell what a sentence must be saying before you have translated all of it.',
+  sections: [
+    {
+      h: 'Two premises and a conclusion',
+      blocks: [
+        'The basic proof is the **syllogism**: two statements (the premises) that together force a third (the conclusion). Here is a complete one, with a reason tucked in to support the first premise:',
+        { ex: '…[omne] compositum ex materia et forma est corpus, quantitas enim dimensiva est quae primo inhaeret materiae. [Sed] Deus non est corpus, ut ostensum est. [Ergo] Deus non est compositus ex materia et forma.', ref: 'I q. 3 a. 2 s. c.', en: '…everything composed of matter and form is a body, for dimensive quantity is what first inheres in matter. But God is not a body, as has been shown. Therefore God is not composed of matter and form.' },
+        {
+          table: [
+            ['Step', 'What it does', 'Words that mark it'],
+            ['First premise', 'states a general rule', '*omne*, *omnis*, *nūllus*, *quidquid*'],
+            ['Second premise', 'says whether the case fits the rule', '*sed*, *autem*, *vērō*'],
+            ['Conclusion', 'says what follows', '*ergō*, *igitur*, *unde*, *relinquitur quod*'],
+            ['Support', 'gives a reason for a premise', '*enim*, *nam*, *quia*, *cum*'],
+          ],
+          latin: [],
+        },
+        'One idea appears in both premises and drops out of the conclusion. Here it is *corpus*, "body". This is the **middle term**, and it is what joins the other two ideas, "God" and "composed of matter and form". When you lose your way in an argument, look for the word the two premises share.',
+        { tip: 'Phrases like *ut ostēnsum est*, "as has been shown", and *ut ex dictīs patet*, "as is clear from what has been said", tell you that a premise was proved earlier. Thomas won\'t prove it again, and you can go back and find the place.' },
+      ],
+    },
+    {
+      h: 'When the conclusion comes first',
+      blocks: [
+        'In the body of an article Thomas usually states his answer first and proves it afterward. *Enim* in the second sentence is the sign that the proof has begun. At the end, *unde* brings you back to the answer:',
+        { ex: 'Respondeo dicendum quod [omne ens, inquantum est ens, est bonum]. Omne [enim] ens, inquantum est ens, est in actu, et quodammodo perfectum… Perfectum [vero] habet rationem appetibilis et boni, ut ex dictis patet. [Unde] sequitur omne ens, inquantum huiusmodi, bonum esse.', ref: 'I q. 5 a. 3 co.', en: 'I answer that it must be said that every being, insofar as it is a being, is good. For every being, insofar as it is a being, is in act and in some way perfect… Now what is perfect has the character of the desirable and the good, as is clear from what has been said. Hence it follows that every being, as such, is good.', note: 'The middle term is *perfectum*.' },
+        'When he has more than one proof, he numbers them: *Prīmō quidem, quia* …, *Secundō, quia* …, *Tertiō, quia* …. Each one is complete, and each one proves the whole answer.',
+      ],
+    },
+    {
+      h: 'If that were so…',
+      blocks: [
+        'Thomas also proves a claim by supposing its opposite and showing that something false would follow. The pattern is *sī*, then the consequence, then a short clause that rejects it. That last clause is a relative, *quod*, "which" or "and this":',
+        {
+          table: [
+            ['Latin', 'Meaning'],
+            ['*quod est impossibile*', 'which is impossible'],
+            ['*quod patet esse falsum*', 'which is clearly false'],
+            ['*quod absurdum est dīcere*', 'which it is absurd to say'],
+            ['*quod est inconveniēns*', 'which is unacceptable'],
+          ],
+          latin: [],
+          rowHeads: false,
+        },
+        { ex: '[Si igitur] non sit suum esse, erit ens per participationem, et non per essentiam. Non ergo erit primum ens, [quod absurdum est dicere].', ref: 'I q. 3 a. 4 co.', en: 'If, then, he is not his own existence, he will be a being by participation and not by essence. Therefore he will not be the first being, which it is absurd to say.' },
+        '*Inconveniēns* doesn\'t mean "inconvenient". It is something that does not fit with what is already known, and so can\'t be accepted:',
+        { ex: 'Si igitur prima illorum generum non sunt in Deo, erunt multa prima extra Deum, [quod est inconveniens].', ref: 'I q. 3 a. 6 arg. 2', en: 'If, then, the first members of those genera are not in God, there will be many firsts outside God, which is unacceptable.', note: 'This one comes from an objection. The objectors use the same pattern.' },
+      ],
+    },
+    {
+      h: 'Answering an argument',
+      blocks: [
+        'A reply doesn\'t have to deny the conclusion outright. Often it says that the conclusion doesn\'t follow, *nōn sequitur*:',
+        { ex: 'Unde [non sequitur] quod aliquid extra Deum sit aeternum.', ref: 'I q. 10 a. 3 ad 3', en: 'Hence it does not follow that something outside God is eternal.' },
+        'Or it says what would have to be true for the argument to work. The imperfect subjunctive shows that it isn\'t true ({{subjunctive-uses}}):',
+        { ex: 'Ad primum ergo dicendum quod ratio illa [procederet], [si] tempus et aeternitas [essent] mensurae unius generis…', ref: 'I q. 10 a. 4 ad 1', en: 'To the first, then, it must be said that that argument would succeed if time and eternity were measures of one genus…', note: '*Ratiō* is "argument" here, and *prōcēdere* is "go through, succeed".' },
+        { tip: 'The objections are built just as carefully as the answers. A clear, confident proof near the start of an article may be one that Thomas is about to answer, so check which part of the article you are in ({{article}}).' },
+      ],
+    },
+  ],
+  practice: [
+    {
+      type: 'match',
+      q: 'Match each expression with its job in an argument.',
+      pairs: [
+        ['*sed*, *autem*', 'brings in the second premise'],
+        ['*ergō*, *igitur*', 'draws the conclusion'],
+        ['*enim*', 'supports what was just said'],
+        ['*ut ostēnsum est*', 'says that a premise was proved earlier'],
+        ['*quod est inconveniēns*', 'rejects a consequence'],
+      ],
+      why: 'These words are signposts. Find them first, and the shape of the argument appears.',
+    },
+    {
+      type: 'choice',
+      q: 'Which conclusion follows from these two premises?',
+      la: 'Quod enim est supra omnia, non est in omnibus rebus. Sed Deus est supra omnia…',
+      ref: 'I q. 8 a. 1 arg. 1',
+      options: [
+        '*Ergō Deus nōn est in omnibus rēbus.*',
+        '*Ergō Deus est in omnibus rēbus.*',
+        '*Ergō omnia sunt suprā Deum.*',
+        '*Ergō Deus nōn est suprā omnia.*',
+      ],
+      answer: 0,
+      why: '"What is above all things is not in all things. But God is above all things. Therefore God is not in all things." The middle term is "above all things". It is an objection, and the next lesson looks at Thomas\'s reply.',
+    },
+    {
+      type: 'pick',
+      q: 'Click the word that brings in the second premise and the word that draws the conclusion.',
+      la: 'Praeterea, aeternitas mensura quaedam est. {Sed} Deo non convenit esse mensuratum. {Ergo} non competit ei esse aeternum.',
+      ref: 'I q. 10 a. 2 arg. 3',
+      why: '"Furthermore, eternity is a kind of measure. But it does not belong to God to be measured. Therefore it does not belong to him to be eternal." *Praetereā* only says that this is one more objection.',
+    },
+    {
+      type: 'choice',
+      q: 'What is the middle term, the idea that both premises share?',
+      la: 'Omne enim quod habet animam, est compositum ex materia et forma, quia anima est forma corporis. Sed Scriptura attribuit animam Deo… Ergo Deus est compositus ex materia et forma.',
+      ref: 'I q. 3 a. 2 arg. 1',
+      options: ['having a soul', 'being composed', 'God', 'Scripture'],
+      answer: 0,
+      why: '"Everything that has a soul is composed of matter and form… But Scripture attributes a soul to God… Therefore God is composed of matter and form." *Anima* is in both premises and not in the conclusion.',
+    },
+    {
+      type: 'choice',
+      q: 'What is the last sentence doing?',
+      la: 'Si ergo ratio boni consistit in modo, specie et ordine, oportet etiam quod modus habeat modum, speciem et ordinem, et similiter species et ordo. [Ergo procederetur in infinitum].',
+      ref: 'I q. 5 a. 5 arg. 2',
+      options: [
+        'rejecting the *sī* clause, because it leads to an endless series',
+        'proving that there are infinitely many goods',
+        'telling the reader to go on to the next question',
+        'supporting the *sī* clause with a second reason',
+      ],
+      answer: 0,
+      why: '"Therefore one would go on to infinity." An endless series is taken as impossible, so the objector concludes that the claim is wrong. Thomas keeps the claim, and replies that the series never starts.',
+    },
+    {
+      type: 'typed',
+      q: 'Fill the gap with the passive verb that means literally "it is left", used when every other possibility has been ruled out: *unde ____ quod Deus nōn sit in genere*.',
+      answers: ['relinquitur'],
+      why: '*Relinquitur quod*, "it remains that": "hence it remains that God is not in a genus".',
+    },
+    {
+      type: 'choice',
+      q: 'What does *nōn est inconveniēns* mean here?',
+      la: 'Sic autem esse aliquod creatum infinitum, quod non finiatur quodam alio, [non est inconveniens].',
+      ref: 'I q. 10 a. 5 ad 4',
+      options: [
+        'is not an unacceptable result',
+        'is not a nuisance',
+        'does not come together',
+        'is not convincing',
+      ],
+      answer: 0,
+      why: '"But that something created should be infinite in this way, in that it is not bounded by something else, is not unacceptable." The objector had said it was impossible.',
+    },
+    {
+      type: 'choice',
+      q: 'Why does Thomas add the highlighted words?',
+      la: 'Perfectum vero habet rationem appetibilis et boni, [ut ex dictis patet].',
+      ref: 'I q. 5 a. 3 co.',
+      options: [
+        'He proved this premise earlier.',
+        'He is quoting an authority.',
+        'He is stating his conclusion.',
+        'He thinks this needs no proof at all.',
+      ],
+      answer: 0,
+      why: '"As is clear from what has been said": he had argued it in the first article of the same question.',
+    },
+    {
+      type: 'translate',
+      la: 'Sed omne corpus superficiem habens est finitum, quia superficies est terminus corporis finiti. Ergo omne corpus est finitum.',
+      ref: 'I q. 7 a. 3 s. c.',
+      model: 'But every body that has a surface is finite, because a surface is the boundary of a finite body. Therefore every body is finite.',
+      why: 'The premise before this one is *omne corpus superficiem habet*, "every body has a surface", so the middle term is "having a surface".',
+    },
+  ],
+};

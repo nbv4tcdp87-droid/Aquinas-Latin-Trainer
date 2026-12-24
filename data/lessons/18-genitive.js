@@ -1,0 +1,156 @@
+// Lesson 18: the genitive beyond "of". Subjective and objective, the whole behind a part, "it belongs to"
+// (est, proprium est, dē ratiōne est), the genitive of kind, and genitives in chains.
+export default {
+  id: 'genitive',
+  title: 'The Genitive at Work',
+  summary: 'More than "of": the difference between *scientia Deī* and *cognitiō causae*, the whole behind a part, and *est* with a genitive, "it belongs to".',
+  intro: 'You learned to translate the genitive as "of", and that usually works. But "of" covers several different relations, and an argument can depend on which one is meant.',
+  sections: [
+    {
+      h: 'Knowledge of God: whose?',
+      blocks: [
+        'Some nouns have a verb inside them: *cognitiō* (*cognōscō*), *scientia* (*sciō*), *prīvātiō* (*prīvō*). A genitive with such a noun can name either the one who **does** the action or the thing the action is done **to**. Here God and the blessed are the ones who know:',
+        { ex: '…quia procedit ex principiis notis lumine superioris scientiae, quae scilicet est [scientia Dei et beatorum].', ref: 'I q. 1 a. 2 co.', en: '…because it proceeds from principles known by the light of a higher science, namely the knowledge that God and the blessed have.' },
+        'In the next sentence the cause doesn\'t know anything. It is what comes to be known:',
+        { ex: '…cum enim effectus aliquis nobis est manifestior quam sua causa, per effectum procedimus ad [cognitionem causae].', ref: 'I q. 2 a. 2 co.', en: '…for when some effect is more evident to us than its cause, we proceed through the effect to knowledge of the cause.' },
+        'To decide, turn the noun back into a verb and try the genitive as its subject, then as its object. *Deus scit*, "God knows", makes sense in the first sentence; *causam cognōscimus*, "we know the cause", makes sense in the second. Grammars call these the **subjective** and the **objective** genitive.',
+      ],
+    },
+    {
+      h: 'The whole behind a part',
+      blocks: [
+        'A genitive can name the group that something is taken from. You have met it with *aliquid* ({{indefinite}}). It also goes with numbers, superlatives, *quīdam* and *nūllus*, and it may come first:',
+        { ex: '[Speculativarum] enim [scientiarum] una altera dignior dicitur…', ref: 'I q. 1 a. 5 co.', en: 'For of the speculative sciences, one is called nobler than another…' },
+        { ex: 'Illud autem quod est maxime formale [omnium], est ipsum esse…', ref: 'I q. 7 a. 1 co.', en: 'Now that which is most formal of all is existence itself…' },
+        { ex: 'Unde, cum Deus nullo [istorum modorum] sit mutabilis, proprium eius est omnino immutabilem esse.', ref: 'I q. 9 a. 2 co.', en: 'Hence, since God is changeable in none of these ways, it is proper to him to be wholly unchangeable.' },
+      ],
+    },
+    {
+      h: '"It belongs to"',
+      blocks: [
+        'With *est*, a genitive can mean "it belongs to" or "it is the part of". The subject is often an infinitive:',
+        { ex: '…[sapientis est] ordinare, et non ordinari…', ref: 'I q. 1 a. 6 arg. 1', en: '…it belongs to the wise to put things in order, not to be put in order…' },
+        { ex: 'Secundo, quia cum Deus sit prima causa efficiens, [eius est] primo et per se agere.', ref: 'I q. 3 a. 8 co.', en: 'Second, because, since God is the first efficient cause, it belongs to him to act primarily and through himself.' },
+        'Three set phrases also combine *est* with a genitive, though the genitive does a different job in each:',
+        {
+          table: [
+            ['Phrase', 'Meaning'],
+            ['*proprium est* + genitive', 'it is proper to, it belongs only to'],
+            ['*est dē ratiōne* + genitive', 'it is part of the notion of'],
+            ['*est ēiusdem generis*', 'it is of the same genus'],
+          ],
+          latin: [],
+        },
+        { ex: 'Respondeo dicendum quod esse ubique primo et per se, est [proprium Dei].', ref: 'I q. 8 a. 4 co.', en: 'I answer that it must be said that to be everywhere, primarily and through oneself, is proper to God.' },
+        { ex: 'Sed [de ratione potentiae] est, quod sit principium agendi in aliud…', ref: 'I q. 8 a. 3 ad 3', en: 'But it is part of the notion of power that it is a source of acting on something else…' },
+        { ex: 'Sed nulla creatura est [eiusdem generis] cum Deo…', ref: 'I q. 4 a. 3 arg. 2', en: 'But no creature is of the same genus as God…', note: 'This genitive says what kind of thing something is. "The same … as" is *īdem … cum* ({{demonstratives}}).' },
+      ],
+    },
+    {
+      h: 'Genitives in chains',
+      blocks: [
+        'One genitive can depend on another. Start from the noun that is not genitive and work outward:',
+        { ex: '…necesse est quod in effectu sit similitudo [formae agentis].', ref: 'I q. 4 a. 3 co.', en: '…there must be in the effect a likeness of the agent\'s form.', note: '*Similitūdō* (of what?) *formae* (whose?) *agentis*.' },
+        'A genitive can also stand between a preposition and its noun. The preposition reaches over the genitive to the noun it governs:',
+        { ex: '…[a] cuius tamen veritatis [cognitione] dependet tota hominis salus…', ref: 'I q. 1 a. 1 co.', en: '…yet on the knowledge of this truth depends the whole salvation of man…', note: '*Ā* governs *cognitiōne*. *Cūius vēritātis*, "of which truth", sits between them, and *hominis* sits between *tōta* and *salūs*.' },
+        { tip: 'The *Summa* is printed without macrons, so in the fourth declension *āctus* (nominative singular) looks the same as *āctūs* (genitive singular, or nominative or accusative plural). The same goes for *habitus*, *mōtus* and *effectus*. Check what the word is joined to.' },
+      ],
+    },
+  ],
+  practice: [
+    {
+      type: 'choice',
+      q: 'In *cognitiō Deī per effectūs*, "knowledge of God through his effects", what part does *Deī* play?',
+      options: [
+        'God is the one who is known.',
+        'God is the one who knows.',
+        'God is the whole of which knowledge is a part.',
+        'God is the owner of the effects only.',
+      ],
+      answer: 0,
+      why: 'We know God through his effects, so God is the object of the knowing: an objective genitive, like *cognitiō causae*.',
+    },
+    {
+      type: 'match',
+      q: 'Match each phrase with its meaning.',
+      pairs: [
+        ['*proprium Deī*', 'belonging only to God'],
+        ['*dē ratiōne aeternitātis*', 'part of the notion of eternity'],
+        ['*ēiusdem generis*', 'of the same genus'],
+        ['*aliquid aeternitātis*', 'some part of eternity'],
+        ['*cognitiō causae*', 'the knowing of the cause'],
+      ],
+      why: 'All five are genitives, and only some of them are best translated by "of".',
+    },
+    {
+      type: 'choice',
+      q: 'Choose the best translation.',
+      la: 'Ergo non est solius Dei proprium esse immutabile.',
+      ref: 'I q. 9 a. 2 arg. 3',
+      options: [
+        'Therefore being unchangeable is not proper to God alone.',
+        'Therefore God is not unchangeable.',
+        'Therefore only God\'s own existence is unchangeable.',
+        'Therefore it is not proper for God to be alone and unchangeable.',
+      ],
+      answer: 0,
+      why: 'The subject is the infinitive phrase *esse immūtābile*; *sōlīus Deī* is genitive with *proprium*. *Sōlīus* has the *-īus* ending of {{indefinite}}.',
+    },
+    {
+      type: 'pick',
+      q: 'Click the genitive that names the group *quīdam* is taken from.',
+      la: 'Et inde est quod quidam {antiquorum}, quasi ab ipsa veritate coacti, posuerunt primum principium esse immobile.',
+      ref: 'I q. 9 a. 1 co.',
+      why: '*Quīdam antīquōrum*, "some of the ancients": "And that is why some of the ancients, as if compelled by the truth itself, held that the first principle is immovable."',
+    },
+    {
+      type: 'choice',
+      q: 'What case is *habitus* here?',
+      la: 'Proprie autem illud assignatur obiectum alicuius potentiae vel [habitus]…',
+      ref: 'I q. 1 a. 7 co.',
+      options: [
+        'genitive singular, joined to *potentiae* by *vel*',
+        'nominative singular, the subject of *assignātur*',
+        'nominative plural, joined to *obiectum*',
+        'accusative plural, the object of *assignātur*',
+      ],
+      answer: 0,
+      why: '*Vel* joins like to like: *alicūius potentiae vel habitūs*, "of some power or habit". With macrons the genitive would be *habitūs*.',
+    },
+    {
+      type: 'typed',
+      q: 'Which word does *sub* govern?',
+      la: '…[sub] cuius ratione omnia referuntur ad potentiam vel habitum…',
+      ref: 'I q. 1 a. 7 co.',
+      answers: ['ratiōne'],
+      why: 'The genitive *cūius* stands between the preposition and its noun: *sub cūius ratiōne*, "under whose aspect": "under the aspect of which all things are referred to the power or habit".',
+    },
+    {
+      type: 'typed',
+      q: 'Fill the gap with the Latin for "to the wise man": *____ est ordināre*, "it belongs to the wise man to put things in order".',
+      answers: ['sapientis'],
+      why: 'The genitive with *est* means "it belongs to". *Sapientis* is the genitive singular of *sapiēns*.',
+    },
+    {
+      type: 'choice',
+      q: 'What does *omnium est ūnum tempus* mean here?',
+      la: '…nec omnia temporalia simul incipiunt, et tamen [omnium est unum tempus]…',
+      ref: 'I q. 10 a. 6 ad 3',
+      options: [
+        'there is one time for them all',
+        'time is the one thing among all',
+        'all things are in time once',
+        'everything has a time of its own',
+      ],
+      answer: 0,
+      why: '*Omnium est*, "belongs to them all": "not all temporal things begin at once, and yet there is one time for them all".',
+    },
+    {
+      type: 'translate',
+      la: 'Nulla autem species numeri est infinita, quia quilibet numerus est multitudo mensurata per unum.',
+      ref: 'I q. 7 a. 4 co.',
+      model: 'But no species of number is infinite, because every number is a multitude measured by one.',
+      why: '*Numerī* is genitive with *speciēs*. *Quīlibet*, "any whatever", is like *quī* with *-libet* added.',
+    },
+  ],
+};

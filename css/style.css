@@ -566,6 +566,9 @@ select.field-good { border-color: var(--good); background: #e5f4ea; }
 
 /* ---- Lessons ---- */
 .lesson-list { display: flex; flex-direction: column; gap: 10px; margin-top: 14px; }
+.lesson-part { margin-top: 26px; }
+.lesson-part h3 { font-family: Georgia, serif; color: var(--maroon-dark); font-size: 1.2rem; margin: 0 0 4px; }
+.lesson-part p { margin: 0; color: var(--ink-soft); }
 /* Each lesson in the list is a button, so it drops the general button colors */
 .lesson-item {
   display: flex;
